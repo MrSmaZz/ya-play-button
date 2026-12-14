@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Play — Быстрый переход на другой домен",
+  "version": "1.3",
+  "description": "Добавляет кнопку в шапку страницы для быстрого открытия текущего пути URL на пользовательском домене.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.kinopoisk.ru/*", "https://kinopoisk.ru/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
